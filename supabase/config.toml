@@ -1,0 +1,4 @@
+project_id = "osgcgosyjoebnirokean"
+
+[functions.ai-generate]
+verify_jwt = false
