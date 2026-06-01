@@ -1,73 +1,107 @@
-# Welcome to your Lovable project
+# Social Media Manager
 
-## Project info
+A lightweight, extensible dashboard for planning, generating, and scheduling social media content.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This repository contains a Vite + React + TypeScript app using Tailwind CSS and shadcn-ui components. It also includes Supabase integration and an edge function for AI-generated content.
 
-## How can I edit this code?
+**Live demo / screenshots:** Add a screenshot or deployment link here for best GitHub display.
 
-There are several ways of editing your application.
+--
 
-**Use Lovable**
+## Quick links
+- **Source:** This repository
+- **Local dev:** `npm run dev`
+- **Build:** `npm run build`
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+--
 
-Changes made via Lovable will be committed automatically to this repo.
+## Features
+- Create and manage audiences and scheduled posts
+- AI-assisted caption generation (see `supabase/functions/ai-generate`)
+- Post scheduling and calendar view
+- Modern UI components via shadcn-ui + Tailwind
+- Supabase auth and storage integration
 
-**Use your preferred IDE**
+--
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Tech stack
+- **Framework:** Vite + React + TypeScript
+- **Styling:** Tailwind CSS
+- **UI primitives:** shadcn-ui
+- **Backend / Auth:** Supabase
+- **Edge functions:** Supabase Functions (server-side AI generation)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+--
 
-Follow these steps:
+## Getting Started
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
+Prerequisites
+- Node.js 18+ or compatible (use nvm if needed)
+- npm or pnpm
+
+Clone and install
+
+```bash
 git clone <YOUR_GIT_URL>
+cd Social\ Media\ Manager
+npm install
+```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Run development server
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Build for production
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+npm run build
+npm run preview
+```
 
-**Use GitHub Codespaces**
+Tests
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```bash
+npm run test
+```
 
-## What technologies are used for this project?
+--
 
-This project is built with:
+## Environment & Supabase
+- Copy `.env.example` (if present) or configure environment variables for Supabase.
+- The Supabase client lives in `src/integrations/supabase/client.ts` and types in `src/integrations/supabase/types.ts`.
+- Server-side function for AI generation is at `supabase/functions/ai-generate/index.ts`.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+--
 
-## How can I deploy this project?
+## Project structure (high level)
+- `src/` — frontend source
+	- `components/` — UI components and layout
+	- `pages/` — route pages (Audience, Generator, Scheduler, Settings)
+	- `integrations/` — Supabase client and types
+	- `lib/` — utilities
+- `supabase/` — Supabase config and edge functions
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+--
 
-## Can I connect a custom domain to my Lovable project?
+## Deployment
+- This project can be deployed to Vercel, Netlify, or Supabase Hosting. For Supabase, follow their docs to deploy the functions and connect environment variables.
 
-Yes, you can!
+--
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## Contributing
+- Fork the repo and open a pull request with a clear description.
+- Add or update tests for new features or bug fixes.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+--
+
+## License
+- Add a license file (e.g., MIT) or update this section to reflect your chosen license.
+
+--
+
+## Contact
+- Maintainer: Add your name and contact or link to your GitHub profile.
+
+If you'd like, I can add a screenshot, badges, or a ready-to-use `.env.example` and `LICENSE` file next.
